@@ -1,0 +1,4 @@
+requests>=2.31
+anthropic
+python-docx>=1.1
+tzdata
